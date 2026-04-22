@@ -1,0 +1,44 @@
+# Core PDF processing
+
+pypdf
+PyPDF2
+
+# LangChain ecosystem
+
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Embeddings (Hugging Face)
+
+sentence-transformers
+transformers
+huggingface_hub
+
+# Vector database (choose ONE)
+
+chromadb
+
+# faiss-cpu        # alternative (uncomment if using FAISS)
+
+# pinecone-client  # alternative (cloud vector DB)
+
+# LLM integration (for Grok via API)
+
+requests
+httpx
+
+# Environment & utilities
+
+python-dotenv
+tqdm
+numpy
+scikit-learn
+
+# Optional (better performance / tokenization)
+
+tiktoken
+
+langchain-groq
+streamlit
