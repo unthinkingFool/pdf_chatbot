@@ -35,7 +35,7 @@ pdf_chat/
 ├── logic.py           # Core RAG Pipeline & LLM Integration
 ├── requirements.txt   # Dependency Specifications
 ├── .env               # Environment Configuration (Local Only)
-└── data/              # Persistent Storage for Vector Database
+└── data/              # keeping the test docs
 ```
 
 ##  Installation & Deployment
